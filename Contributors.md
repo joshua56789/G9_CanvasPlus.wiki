@@ -9,4 +9,4 @@
 | Johnson  | [ZingZing001]    | UI/UX design, API testing |
 | Gibson   | [TrapezoidaI]    | UI/UX design |
 | Aolin    | [aolin12138]     | API testing (Java / Spring Boot) |
-| Joshua   | [joshua56789]    | Documentation, repo maintenance |
+| Joshua   | [joshua56789]    | Documentation |
