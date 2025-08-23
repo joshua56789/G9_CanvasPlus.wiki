@@ -1,4 +1,4 @@
-## Architecture Overview
+# Architecture Overview
 - **Monorepo** structure with `frontend/` and `backend/` subprojects.
 - **Frontend**: React, Gridish starter, component-based widgets.
 - **Backend**: Java / Spring Boot (API layer).
@@ -8,7 +8,7 @@
   - Google Calendar API
   - OpenAI API
 
-# Widgets — Quick Wiki
+# Widgets
 
 This file documents how to create and wire a widget component into the project’s `App.jsx` and `WidgetGrid`.
 
