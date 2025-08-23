@@ -76,6 +76,7 @@
 
 **Discussion / Decisions**
 - Several PRs opened: repo skeleton, auth integration, grid starter. Some minor merge conflicts expected.  
+- Google Calendar import is A1 as well now.
 - Demo checklist for class check-in reviewed: basic login per user, API endpoints tested, UI screens for home/dashboard.  
 - Agreed to freeze A1 scope for the check-in demo and move any uncompleted items to A2 backlog.
 
