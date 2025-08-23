@@ -1,6 +1,5 @@
 # CanvasPlus — Project Wiki
 
-test
 **CanvasPlus** is an AI-powered student dashboard that synchronizes Canvas tasks with your personal calendar to create a personalised, smart homepage for managing study schedules.
 
 This wiki contains:
